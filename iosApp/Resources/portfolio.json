@@ -1,34 +1,349 @@
 {
-  "name": "Yehia Reda",
-  "username": "yehia-reda",
-  "headline": "Senior Android Engineer",
-  "bio": "I build Kotlin Multiplatform apps and developer tools.",
-  "location": "Cairo, Egypt",
-  "email": "yehia@example.com",
-  "social_links": [
-    { "platform": "github", "url": "https://github.com/yehia" },
-    { "platform": "linkedin", "url": "https://linkedin.com/in/yehia" }
-  ],
-  "skills": [
-    { "name": "Kotlin", "category": "Languages", "level": "expert" },
-    { "name": "Jetpack Compose", "category": "UI", "level": "advanced" }
-  ],
-  "experiences": [
-    {
-      "role": "Senior Android Engineer",
-      "company": "Acme",
-      "location": "Remote",
-      "start_date": "2022-01",
-      "end_date": null,
-      "current": true,
-      "description": "Lead the KMP migration.",
-      "highlights": []
-    }
-  ],
-  "education": [
-    { "institution": "Cairo University", "degree": "BSc Computer Science", "field_of_study": null, "start_date": "2015", "end_date": "2019" }
-  ],
-  "projects": [
-    { "title": "Portify", "description": "Portfolio generator.", "live_url": "https://portify.app", "source_url": null, "logo_url": null, "images": [], "tags": ["KMP", "Compose"] }
-  ]
+    "name": "Yehia Reda Bakr",
+    "username": "portify-user-9f4ka",
+    "headline": "Senior Android Developer and Team Lead",
+    "bio": "Senior Android Developer and Team Leader with 12 years of experience across ride-hailing, fintech, healthcare, and e-commerce. Sole Android engineer at Drovox (Saudi ride-hailing), owning architecture and release for the Captain and Passenger apps with Kotlin, MVVM, MVI, and Clean Architecture; independently ships Kotlin Multiplatform (KMP) and Jetpack Compose apps to Google Play and the App Store. Cut native memory by 92% (1.4 GB to 106 MB), led Android teams of 16+ developers, and shipped 23+ production apps to Google Play.",
+    "location": "Riyadh, Saudi Arabia",
+    "email": "yehiareda376@gmail.com",
+    "avatar_url": null,
+    "social_links": [
+        {
+            "platform": "linkedin",
+            "url": "https://linkedin.com/in/yehia-reda-yehia"
+        },
+        {
+            "platform": "github",
+            "url": "https://github.com/yehiareda4"
+        },
+        {
+            "platform": "website",
+            "url": "https://yehiareda4.github.io/portfolio"
+        }
+    ],
+    "skills": [
+        {
+            "name": "Kotlin",
+            "category": "Languages",
+            "level": "intermediate"
+        },
+        {
+            "name": "Java",
+            "category": "Languages",
+            "level": "intermediate"
+        },
+        {
+            "name": "SQL",
+            "category": "Languages",
+            "level": "intermediate"
+        },
+        {
+            "name": "Android SDK",
+            "category": "Android",
+            "level": "intermediate"
+        },
+        {
+            "name": "Jetpack Compose",
+            "category": "UI",
+            "level": "intermediate"
+        },
+        {
+            "name": "XML Layouts",
+            "category": "UI",
+            "level": "intermediate"
+        },
+        {
+            "name": "Clean Architecture",
+            "category": "Architecture",
+            "level": "intermediate"
+        },
+        {
+            "name": "MVVM",
+            "category": "Architecture",
+            "level": "intermediate"
+        },
+        {
+            "name": "MVI",
+            "category": "Architecture",
+            "level": "intermediate"
+        },
+        {
+            "name": "Hilt",
+            "category": "Dependency Injection",
+            "level": "intermediate"
+        },
+        {
+            "name": "Dagger 2",
+            "category": "Dependency Injection",
+            "level": "intermediate"
+        },
+        {
+            "name": "Koin",
+            "category": "Dependency Injection",
+            "level": "intermediate"
+        },
+        {
+            "name": "Retrofit",
+            "category": "Networking",
+            "level": "intermediate"
+        },
+        {
+            "name": "OkHttp",
+            "category": "Networking",
+            "level": "intermediate"
+        },
+        {
+            "name": "Ktor",
+            "category": "Networking",
+            "level": "intermediate"
+        },
+        {
+            "name": "Socket.io",
+            "category": "Networking",
+            "level": "intermediate"
+        },
+        {
+            "name": "GraphQL",
+            "category": "Networking",
+            "level": "intermediate"
+        },
+        {
+            "name": "Room",
+            "category": "Databases",
+            "level": "intermediate"
+        },
+        {
+            "name": "SQLDelight",
+            "category": "Databases",
+            "level": "intermediate"
+        },
+        {
+            "name": "Firebase Realtime Database",
+            "category": "Databases",
+            "level": "intermediate"
+        },
+        {
+            "name": "Firestore",
+            "category": "Databases",
+            "level": "intermediate"
+        },
+        {
+            "name": "Google Maps SDK",
+            "category": "Maps & Location",
+            "level": "intermediate"
+        },
+        {
+            "name": "Mapbox",
+            "category": "Maps & Location",
+            "level": "intermediate"
+        },
+        {
+            "name": "TomTom Maps SDK",
+            "category": "Maps & Location",
+            "level": "intermediate"
+        },
+        {
+            "name": "Firebase",
+            "category": "Firebase",
+            "level": "intermediate"
+        },
+        {
+            "name": "GitHub Actions",
+            "category": "CI/CD & Testing",
+            "level": "intermediate"
+        },
+        {
+            "name": "Fastlane",
+            "category": "CI/CD & Testing",
+            "level": "intermediate"
+        },
+        {
+            "name": "Maestro",
+            "category": "CI/CD & Testing",
+            "level": "intermediate"
+        },
+        {
+            "name": "JUnit",
+            "category": "CI/CD & Testing",
+            "level": "intermediate"
+        },
+        {
+            "name": "Mockito",
+            "category": "CI/CD & Testing",
+            "level": "intermediate"
+        },
+        {
+            "name": "Espresso",
+            "category": "CI/CD & Testing",
+            "level": "intermediate"
+        },
+        {
+            "name": "AWS",
+            "category": "Cloud & Tools",
+            "level": "intermediate"
+        },
+        {
+            "name": "Git",
+            "category": "Cloud & Tools",
+            "level": "intermediate"
+        },
+        {
+            "name": "Gradle (Kotlin DSL)",
+            "category": "Cloud & Tools",
+            "level": "intermediate"
+        },
+        {
+            "name": "Claude API (Anthropic)",
+            "category": "AI Integration",
+            "level": "intermediate"
+        }
+    ],
+    "experiences": [
+        {
+            "role": "Senior Android Developer",
+            "company": "Drovox",
+            "location": "Riyadh",
+            "start_date": "2024-09",
+            "end_date": null,
+            "current": true,
+            "description": "Sole Android engineer for the Drovox ride-hailing platform - responsible for architecture, development, and release for both Captain & Passenger apps, serving 10,000+ riders and 5,000+ drivers across Saudi Arabia.",
+            "highlights": [
+                "Cut native memory by 92% (1.4 GB to 106 MB) by architecting and debugging a high-performance mapping system (Google Maps SDK + Mapbox), eliminating OOM crashes in production.",
+                "Reduced Maps API costs by cutting requests-per-trip from 7.7 to 5 through Google Places and Mapbox billing optimization.",
+                "Built an automated OCR pipeline using ML Kit and Google Vision to extract driver and vehicle registration data from images, cutting manual document review.",
+                "Built and maintained GitHub Actions CI/CD pipelines with Maestro E2E testing, automating release QA.",
+                "Stack: Kotlin, MVVM, MVI, Clean Architecture, AWS, Firebase, Google Maps SDK, Mapbox."
+            ]
+        },
+        {
+            "role": "Android Team Lead",
+            "company": "Leo Tech",
+            "location": "Jeddah",
+            "start_date": "2023-12",
+            "end_date": "2024-09",
+            "current": false,
+            "description": "Led a 3-person team building a ride-hailing platform (Go Now & Go Now Captain), owning Android development hands\u2011on.",
+            "highlights": [
+                "Delivered production apps with real\u2011time tracking, driver\u2011matching features and real\u2011time trip management and navigation."
+            ]
+        },
+        {
+            "role": "Android Team Lead",
+            "company": "AAIT",
+            "location": "Mansoura",
+            "start_date": "2020-11",
+            "end_date": "2024-03",
+            "current": false,
+            "description": "Led a team of 16+ Android developers delivering 23+ production apps across ride\u2011hailing, delivery, e\u2011commerce, healthcare, and services on the AAIT Google Play account.",
+            "highlights": [
+                "Managed Agile/Scrum sprints and led code reviews across the team.",
+                "Introduced Clean Architecture, MVVM, and Kotlin Coroutines as team standards.",
+                "Managed Google Maps SDK, Firebase, REST APIs, and real\u2011time Socket.io integrations.",
+                "Notable apps: SAR Lost & Found, King Salman Social Center, Morsaal delivery, Taqyeed fuel management, and 20+ Ride\u2011Hailing & Service Apps."
+            ]
+        },
+        {
+            "role": "Android Team Lead",
+            "company": "IPDA3 Tech",
+            "location": "Mansoura",
+            "start_date": "2018-11",
+            "end_date": "2020-11",
+            "current": false,
+            "description": "Delivered multi\u2011app platforms: Sonqr (home delivery - 3 apps), Mo3een (medical - 2 apps), Zonae (nursing - 2 apps).",
+            "highlights": [
+                "Built Sofra v2 (food ordering), Blood Bank v2 (donation platform), One v2 (payment gateway + Bluetooth printers).",
+                "Maintained the Saudi Ministry of Health pregnancy app (Amena) and the Saleh Saudi Cars Trading app."
+            ]
+        },
+        {
+            "role": "Senior Android and iOS Developer",
+            "company": "Smart Deals",
+            "location": "Egypt",
+            "start_date": "2017-12",
+            "end_date": "2018-11",
+            "current": false,
+            "description": "Developed Wzzaa, a social media & marketing ads platform, shipped for both Android and iOS.",
+            "highlights": [
+                "Stack: Java, XML Layouts, MVC, MVP, Dagger 2, Firebase, Material Design."
+            ]
+        },
+        {
+            "role": "Android Developer",
+            "company": "Windozer",
+            "location": "Egypt",
+            "start_date": "2014-06",
+            "end_date": "2017-12",
+            "current": false,
+            "description": "Developed a comprehensive healthcare application covering patient management, appointments, and medical records.",
+            "highlights": [
+                "Built core features using Java, REST APIs, and Android SDK with a focus on reliability and data accuracy."
+            ]
+        },
+        {
+            "role": "Senior Android Developer",
+            "company": "Ekhsemli",
+            "location": "Riyadh",
+            "start_date": "2026-05",
+            "end_date": null,
+            "current": true,
+            "description": "Building a discount coupon application operating in Saudi Arabia.",
+            "highlights": [
+                "Stack: Kotlin, MVVM, MVI, Clean Architecture, Firebase.",
+                "The app serves 100,000+ users.",
+                "Live on Google Play: Ekhsemli."
+            ]
+        },
+        {
+            "role": "Senior Android Developer",
+            "company": "TAAT Platform",
+            "location": "Riyadh",
+            "start_date": "2023-01",
+            "end_date": "2024-08",
+            "current": false,
+            "description": "Built TAAT ride\u2011hailing & delivery platform (Client & Captain apps).",
+            "highlights": [
+                "Reduced mapping costs by migrating from Google Maps to TomTom.",
+                "Stack: Kotlin, MVVM, Clean Architecture, Firebase.",
+                "Live on Google Play: TAAT Client | TAAT Captain."
+            ]
+        }
+    ],
+    "education": [
+        {
+            "institution": "Al\u2011Sharif Academy, Kafr Al\u2011Sheikh",
+            "degree": "Bachelor of Computers & Information",
+            "field_of_study": "Computer Science",
+            "start_date": "2012-09",
+            "end_date": "2016-05"
+        },
+        {
+            "institution": "Udacity",
+            "degree": "Nanodegree",
+            "field_of_study": "Android Development",
+            "start_date": null,
+            "end_date": "2016"
+        },
+        {
+            "institution": "IT Share Center, Kafr Al\u2011Sheikh",
+            "degree": "Certificate",
+            "field_of_study": "Java (J2SE & J2EE)",
+            "start_date": null,
+            "end_date": "2013"
+        }
+    ],
+    "projects": [
+        {
+            "title": "Dakhly - Personal Finance App",
+            "description": "Owner and sole developer of Dakhly, a personal finance Kotlin Multiplatform app targeting Arabic\u2011speaking users. Built with Kotlin, Kotlin Multiplatform (KMP), Firebase Auth, Firebase Realtime Database, Koin, and SQLDelight. Covers full product lifecycle: auth, home dashboard, wallets/transactions, categories/budgets, AI assistant, and premium gating. Published on iOS App Store; Android release in progress.",
+            "live_url": null,
+            "source_url": null,
+            "logo_url": null,
+            "images": [],
+            "tags": [
+                "Kotlin Multiplatform",
+                "Finance",
+                "Android",
+                "iOS"
+            ]
+        }
+    ]
 }
